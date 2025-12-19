@@ -2,7 +2,15 @@
   font-family: "Iceland", sans-serif;
   font-weight: 400;
   font-style: normal;
+  
   z-index: 1;
+}
+body{
+     background: 
+                repeating-linear-gradient(0deg, transparent, transparent 2px, rgba(138, 43, 226, 0.03) 2px, rgba(138, 43, 226, 0.03) 4px),
+                repeating-linear-gradient(90deg, transparent, transparent 2px, rgba(138, 43, 226, 0.03) 2px, rgba(138, 43, 226, 0.03) 4px),
+                radial-gradient(ellipse at center, #2d0052 0%, #1a0033 70%),
+                #1a0033;
 }
 .no-gutter{
     --bs-gutter-x:0 !important;
@@ -15,7 +23,7 @@
    
     position: fixed;
     min-width: 100%;
-   
+
 
     display: block;
 
@@ -27,6 +35,7 @@
 .space-background video{
     position: absolute;
     min-width:600px;
+
     height:100vh;
     overflow: hidden;
     object-fit: cover;
@@ -42,16 +51,19 @@
     background-color: transparent !important;
     position:fixed;
     z-index: 1000;
-    margin-left:-12%;
+    
+    margin-left: -10%;
+    padding-left: 15% !important;
     width: 130%;
- 
+    text-shadow: #2d0052 0 0 5px;
 
 }
 .navigation.scrolled{
     background-image: url("../images/stars.jpg") !important;
+ 
     background-repeat: repeat-x;
-    --bs-gutter-x:0 !important;
-    
+    opacity: 0.77;
+
     padding:0;
 }
 .nav-menu{
@@ -59,6 +71,7 @@
     width: 100%;
     font-size: 2rem;
     --bs-gutter-x: 0;
+   
     z-index: 10;
     margin: 0;
 }
@@ -80,11 +93,11 @@
     margin-right:2px;
 }
 .menu:focus,.menu:focus-within{
-    color: #6041e1;
+    color: #9B5DE0;
     padding-left: 20px;
 }
 .menu:hover{
-    color:#6041e1;
+    color: #9B5DE0;
     font-size:2.1rem;
     transition:0.7s ease-in-out;
 }
@@ -111,6 +124,8 @@
     height:10px;
 }
 .rocket-icon{
+    opacity: 1 !important;
+    margin-left: -80% !important;
     object-fit: cover;
     max-width:46px; 
     color:rgb(255, 255, 255);
@@ -137,13 +152,19 @@
     bottom: 0;
     
 }
-.main{
-    background-color: black;
+.main1{
+    
+     background: 
+                repeating-linear-gradient(0deg, transparent, transparent 2px, rgba(138, 43, 226, 0.03) 2px, rgba(138, 43, 226, 0.03) 4px),
+                repeating-linear-gradient(90deg, transparent, transparent 2px, rgba(138, 43, 226, 0.03) 2px, rgba(138, 43, 226, 0.03) 4px),
+                radial-gradient(ellipse at center, #2d0052 0%, #1a0033 70%),
+                #1a0033;
     color:white;
     position: relative;
     top:100vh;
     --bs-gutter-x:0;
     padding-top: 80px;
+    height: 100vh;
 
 }
 
@@ -160,7 +181,7 @@
 @media (min-width: 576px){
     .space-background video{
         min-width: 850px;
-        height:100vh;
+        height:40vh;
         color:black;
         
 }
@@ -210,51 +231,4 @@
         color:black;
         
 }
-}
-:root{
-    /* CSS HEX */
---black: #000000ff;
---dark-purple: #22122Eff;
---chocolate-cosmos: #44191Fff;
---lavender-web: #E0DFF7ff;
---penn-blue: #050339ff;
-
-/* CSS HSL */
---black: hsla(0, 0%, 0%, 1);
---dark-purple: hsla(274, 44%, 13%, 1);
---chocolate-cosmos: hsla(352, 46%, 18%, 1);
---lavender-web: hsla(242, 60%, 92%, 1);
---penn-blue: hsla(242, 90%, 12%, 1);
-
-/* SCSS HEX */
---black: #000000ff;
---dark-purple: #22122Eff;
---chocolate-cosmos: #44191Fff;
---lavender-web: #E0DFF7ff;
---penn-blue: rgb(8, 5, 88);
-
-/* SCSS HSL */
---black: hsla(0, 0%, 0%, 1);
---dark-purple: hsla(274, 44%, 13%, 1);
---chocolate-cosmos: hsla(352, 46%, 18%, 1);
---lavender-web: hsla(242, 60%, 92%, 1);
---penn-blue: hsla(242, 90%, 12%, 1);
-
-/* SCSS RGB */
---black: rgba(0, 0, 0, 1);
---dark-purple: rgba(34, 18, 46, 1);
---chocolate-cosmos: rgba(68, 25, 31, 1);
---lavender-web: rgba(224, 223, 247, 1);
---penn-blue: rgba(5, 3, 57, 1);
-
-/* SCSS Gradient */
---gradient-top: linear-gradient(0deg, #000000ff, #22122Eff, #44191Fff, #E0DFF7ff, #050339ff);
---gradient-right: linear-gradient(90deg, #000000ff, #22122Eff, #44191Fff, #E0DFF7ff, #050339ff);
---gradient-bottom: linear-gradient(180deg, #000000ff, #22122Eff, #44191Fff, #E0DFF7ff, #050339ff);
---gradient-left: linear-gradient(270deg, #000000ff, #22122Eff, #44191Fff, #E0DFF7ff, #050339ff);
---gradient-top-right: linear-gradient(45deg, #000000ff, #22122Eff, #44191Fff, #E0DFF7ff, #050339ff);
---gradient-bottom-right: linear-gradient(135deg, #000000ff, #22122Eff, #44191Fff, #E0DFF7ff, #050339ff);
---gradient-top-left: linear-gradient(225deg, #000000ff, #22122Eff, #44191Fff, #E0DFF7ff, #050339ff);
---gradient-bottom-left: linear-gradient(315deg, #000000ff, #22122Eff, #44191Fff, #E0DFF7ff, #050339ff);
---gradient-radial: radial-gradient(#000000ff, #22122Eff, #44191Fff, #E0DFF7ff, #050339ff);
 }

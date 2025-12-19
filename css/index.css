@@ -1,0 +1,12 @@
+.myCarousel{
+
+    margin-top: 30vh;
+    height: 100vh;
+    overflow: hidden;
+}
+.myCarouselItem {
+    height: 100vh;
+}
+.carouCaptionTitle{
+    font-size: 3rem;
+}
