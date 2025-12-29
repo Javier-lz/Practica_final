@@ -1,3 +1,31 @@
+
+.contactImageInfo{
+    margin-bottom: 3vh;
+   
+   
+}
+.contactInfoWrapper {
+    padding-top:5vh;
+    margin-bottom: 5vh;
+}
+.contact-info{
+     float:left; 
+}
+.contactInfo0{
+    margin-top: 3vh;
+   
+   
+}
+#contactInfo p{
+    padding:0;
+    
+    margin-bottom: 0;
+}
+.whyPage p{
+    font-size: 1.24rem;
+    line-height: 1.6;
+    color: white;
+}
 .contact-form{
     margin:auto;
     padding-right: 0;
@@ -21,6 +49,7 @@
 .contact-form h2{
     color: white;
     margin-bottom: 3vh;
+    
     font-size: 2.5rem;
 }
 .formLimit{
@@ -71,6 +100,20 @@
     display: block;
     margin-top: 5px;
 }
+.map-container{
+    margin-top: 5vh;
+    margin-bottom: 5vh;
+    text-align: center;
+}
+.mapframe{
+    border: 2px solid #a855f7;
+    border-radius: 10px;
+    box-shadow: 
+        0 0 5px rgba(168, 85, 247, 0.5),
+        0 0 10px rgba(168, 85, 247, 0.3);
+    width: 100%;
+    height: 400px;
+}
 
 @media (min-width: 576px){
     .form-group{
@@ -89,7 +132,12 @@
         color:black;
         
 }
+.whyPage p{
+    font-size: 1.5rem;
+ }  
+ 
 }
+
 /* Large devices (desktops, 992px and up) */
 @media (min-width: 992px) {
     .space-background video{
@@ -123,4 +171,7 @@
         color:black;
         
 }
+ .whyPage p{
+    font-size: 1.4rem;
+ }
 }

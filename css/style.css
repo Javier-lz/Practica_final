@@ -12,6 +12,9 @@ body{
                 radial-gradient(ellipse at center, #2d0052 0%, #1a0033 70%),
                 #1a0033;
 }
+.observer-anchor{
+    visibility: hidden;
+}
 .no-gutter{
     --bs-gutter-x:0 !important;
 }
@@ -26,8 +29,9 @@ body{
 
 
     display: block;
-
+    z-index: -1;
     top:0;
+    left: 0;
    
     
     --bs-gutter-x:0;
@@ -51,7 +55,8 @@ body{
     background-color: transparent !important;
     position:fixed;
     z-index: 1000;
-    
+    top:0;
+    left:0;
     margin-left: -10%;
     padding-left: 15% !important;
     width: 130%;
@@ -91,6 +96,12 @@ body{
     max-width: 30px;
     margin-top:27px; 
     margin-right:2px;
+
+}
+.menu-icon path{
+    stroke:#2d0052;
+    stroke-width: 5px;
+    filter:drop-shadow(0 0 5px #2d0052);
 }
 .menu:focus,.menu:focus-within{
     color: #9B5DE0;
@@ -152,6 +163,34 @@ body{
     bottom: 0;
     
 }
+.filler{
+    min-height:100vh; 
+    padding-top: 40vh;
+    background-color: transparent !important;
+}
+
+.main-title{
+    font-size: 3.5rem;
+    color:white;
+    line-height: 50%;
+    text-shadow: #2d0052 100px 50px 10px;
+   
+    
+}
+.main-title h1{
+    font-size: 3.5rem;
+    text-shadow: #2d0052 0 0 10px;
+    font-weight: 700;
+}
+.main-title h3{
+    font-size: 2rem;
+    text-shadow: #2d0052 0 0 10px;
+    font-weight: 400;
+    margin-top: 3vh;
+}
+/* Estado inicial: Invisible y un poco desplazado hacia abajo */
+
+
 .main1{
     
      background: 
@@ -161,13 +200,25 @@ body{
                 #1a0033;
     color:white;
     position: relative;
-    top:100vh;
+
+    overflow-y:visible;
     --bs-gutter-x:0;
-    padding-top: 80px;
-    height: 100vh;
+    
+    min-height: 100vh;
 
 }
-
+.footer{
+    background-color: #1a0033;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    font-size: 1.2rem;
+    height: 15vh;
+    margin-top: auto;
+}
 .my-carousel{
     height:100vh; 
 

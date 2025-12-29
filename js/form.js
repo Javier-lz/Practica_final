@@ -93,7 +93,7 @@ function checkEducation() {
     let educationerror=document.querySelector(".error-message[name='education']");
     let isChecked = false; 
 
-    for (let i = 0; i < educationInputs.length-1; i++) {
+    for (let i = 0; i < educationInputs.length; i++) {
         if (educationInputs[i].checked) {
             console.log(educationInputs[i].value);
             isChecked = true; 
@@ -108,10 +108,12 @@ function checkEducation() {
     } 
     return isChecked;  
 
+
 }
 function main(){
     const subbut= document.querySelector(".submit-btn");
-
+ 
+   
     subbut.addEventListener('click',(event)=>{
         let ph = checkPhone();
         let dir = checkDirection();
@@ -122,11 +124,8 @@ function main(){
        if( !(ph && dir && em && na && ed)){
            event.preventDefault(); 
        }
-      
-        
     });
-    
+   
+
 }
-
-
 document.addEventListener("DOMContentLoaded", main); 

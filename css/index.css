@@ -4,9 +4,107 @@
     height: 100vh;
     overflow: hidden;
 }
-.myCarouselItem {
-    height: 100vh;
+.myCarouselItem{
+    height:100vh;
+    background-color: black;
+}
+.carouImage{
+  
+    object-fit: contain;
+    object-position: center;
+}
+
+.carouelBlockText{
+    background-color: rgba(0, 0, 0, 0.4);
+    padding: 10px;
+    border-radius: 10px;
+    height:20vh;
+
 }
 .carouCaptionTitle{
-    font-size: 3rem;
+    font-size: 2.7rem;
+    
+}
+.carouselBlockText p{
+    margin:0;
+    font-size: 1.5rem;
+  
+}
+.content1 h1 {
+    font-size: 2.7rem;
+    text-align: left;
+    padding-top:5vh;
+  
+}
+.content1 h3{
+    font-size: 1.9rem;
+    text-align: left;
+  
+}
+.content1 p{
+    font-size: 1.2rem;
+    text-align: left;
+  
+}
+.contentImage{
+    max-width: 80vw;
+    
+    margin:auto;
+    display:block;
+    margin-bottom: 4vh;
+    
+}
+@media (min-width: 576px){
+
+
+}
+
+
+/* Medium devices (tablets, 768px and up) */
+@media (min-width: 768px) {
+
+}
+/* Large devices (desktops, 992px and up) */
+@media (min-width: 992px) {
+  .carouCaptionTitle{
+    font-size: 4rem;
+}
+.carouselBlockText p{
+    margin:0;
+    font-size: 2rem;
+}
+.content1 h1 {
+    font-size: 4rem;   
+    
+}
+.content1 h3{
+    font-size: 2.5rem;
+}
+.content1 p{
+    font-size: 1.7rem;
+}
+}
+/* X-Large devices (large desktops, 1200px and up) */
+@media (min-width: 1200px) {
+
+}
+/* XX-Large devices (larger desktops, 1400px and up) */
+@media (min-width: 1400px) {
+    .carouCaptionTitle{
+    font-size: 5rem;
+    }
+    .carouselBlockText p{
+        margin:0;
+        font-size: 3rem;
+    }
+    .content1 h1 {
+        font-size: 5rem;
+      }
+    .content1 h3{
+        font-size: 3rem;
+    }
+    .content1 p{
+        font-size: 2.1rem;
+    }
+
 }
